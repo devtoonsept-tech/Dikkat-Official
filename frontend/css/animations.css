@@ -1,0 +1,29 @@
+/* Optional subtle motion. Content is visible without JavaScript. */
+@keyframes reveal-up {
+    from {
+        opacity: .15;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-reveal].is-visible {
+    animation: reveal-up .6s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+[data-reveal]:focus-within {
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

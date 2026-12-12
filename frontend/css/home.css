@@ -1,0 +1,105 @@
+/* Homepage — portrait-led editorial hero */
+.hero {
+    padding-block: 26px 46px;
+    background: radial-gradient(ellipse at 75% 40%, #242521, var(--bg) 65%);
+}
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 25px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    align-items: center;
+    gap: clamp(30px, 5vw, 80px);
+}
+
+.hero-copy {
+    min-width: 0;
+    container-type: inline-size;
+    padding-block: 24px;
+}
+
+.hero-title {
+    font-size: clamp(3.7rem, 9vw, 9.5rem);
+    font-size: min(23cqi, 9.5rem);
+    margin-block: 19px 30px;
+    white-space: nowrap;
+}
+
+.hero-title .outline {
+    display: block;
+    color: var(--accent);
+    margin-top: 8px;
+}
+
+@supports (-webkit-text-stroke: 1px white) {
+    .hero-title .outline {
+        color: transparent;
+        -webkit-text-stroke: 1.5px var(--accent);
+    }
+}
+
+.hero-copy h2 {
+    font-size: clamp(1.55rem, 3vw, 2.5rem);
+    margin-bottom: 14px;
+}
+
+.hero-copy .actions {
+    margin-top: 28px;
+}
+
+.hero-copy .social-row {
+    margin-top: 30px;
+    gap: 22px;
+}
+
+.hero-photo {
+    padding: 12px 12px 0;
+    border: 1px solid var(--line);
+    background: #101210;
+    min-width: 0;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 4.7;
+    object-fit: cover;
+    object-position: center 15%;
+    filter: grayscale(100%);
+}
+
+.hero-photo figcaption {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-block: 14px;
+    color: var(--muted);
+    font-size: .65rem;
+    letter-spacing: .13em;
+}
+
+.identity-band {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px clamp(15px, 4vw, 55px);
+    padding: 17px var(--gutter);
+    background: var(--accent);
+    color: var(--bg);
+    font-size: clamp(.72rem, 1.2vw, 1rem);
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+
+.gallery-preview .portrait-frame {
+    max-width: 460px;
+    justify-self: end;
+}

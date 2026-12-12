@@ -1,0 +1,154 @@
+/* Responsive overrides — shared across all seven pages */
+@media (max-width: 1050px) {
+    .header-inner {
+        min-height: 72px;
+        flex-wrap: wrap;
+        padding-block: 15px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 12px 24px;
+    }
+
+    .js-enabled .navigation {
+        display: none;
+    }
+
+    .js-enabled .navigation.is-open {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        gap: 0 20px;
+        max-height: 65vh;
+        overflow-y: auto;
+    }
+
+    .navigation .button {
+        grid-column: 1 / -1;
+        margin-top: 10px;
+    }
+}
+
+@media (min-width: 1051px) {
+    .menu-toggle {
+        display: none;
+    }
+}
+
+@media (max-width: 800px) {
+    .hero-grid, .split, .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+    }
+
+    .hero-copy {
+        padding-block: 10px;
+    }
+
+    .hero-title {
+        font-size: clamp(4rem, 17vw, 9rem);
+        font-size: min(23cqi, 9rem);
+    }
+
+    .hero-photo, .portrait-frame {
+        width: 100%;
+        max-width: 540px;
+        justify-self: center;
+    }
+
+    .gallery-preview .portrait-frame {
+        justify-self: center;
+    }
+
+    .release-grid, .three-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .heading-row {
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .editorial-panel {
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero-top {
+        flex-wrap: wrap;
+        padding-bottom: 15px;
+    }
+
+    .hero-top .eyebrow {
+        font-size: .61rem;
+    }
+
+    .hero-copy .actions {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy .social-row {
+        gap: 12px 18px;
+    }
+
+    .feature-grid, .three-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .release-grid {
+        gap: 14px;
+    }
+
+    .cover {
+        padding: 12px;
+    }
+
+    .cover-label {
+        font-size: .52rem;
+    }
+
+    .cover-title {
+        font-size: clamp(1.7rem, 8vw, 3rem);
+    }
+
+    .cover-play {
+        width: 32px;
+    }
+
+    .release-info {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .release-info h3 {
+        font-size: 1.1rem;
+    }
+
+    .release-info p {
+        font-size: .71rem;
+    }
+
+    .contact-banner h2 {
+        font-size: clamp(3.1rem, 12vw, 5rem);
+    }
+
+    input, select, textarea {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 340px) {
+    .release-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

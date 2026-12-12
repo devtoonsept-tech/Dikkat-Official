@@ -1,0 +1,165 @@
+/* Inner-page layouts and functional forms */
+.page-intro {
+    padding-block: clamp(68px, 10vw, 130px);
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(ellipse at 80% 10%, #22241f, var(--bg) 70%);
+}
+
+.page-intro .display {
+    max-width: 1100px;
+    margin-block: 22px 25px;
+}
+
+.prose {
+    display: grid;
+    gap: 16px;
+}
+
+.prose p + p {
+    margin-top: 0;
+}
+
+.search-wrap {
+    width: min(100%, 300px);
+}
+
+label {
+    display: block;
+    color: var(--ivory);
+    font-weight: 700;
+    font-size: .85rem;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    color: var(--ivory);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.empty-state {
+    padding: 28px 0;
+    color: var(--muted);
+}
+
+#release-grid + .empty-state + .actions {
+    margin-top: 32px;
+}
+
+.gallery-page .portrait-frame {
+    max-width: 560px;
+}
+
+.gallery-photo {
+    position: relative;
+    display: block;
+}
+
+.gallery-expand {
+    position: absolute;
+    inset: auto 12px 12px;
+    padding: 10px 12px;
+    background: var(--bg);
+    color: var(--accent);
+    font-size: .85rem;
+}
+
+.gallery-page figcaption {
+    padding: 12px 4px 4px;
+    color: var(--muted);
+    font-size: .8rem;
+}
+
+.lightbox {
+    width: min(92vw, 680px);
+    max-height: 92vh;
+    padding: 16px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ivory);
+}
+
+.lightbox::backdrop {
+    background: rgba(0, 0, 0, .88);
+}
+
+.lightbox img {
+    max-height: 78vh;
+    width: 100%;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    display: block;
+    margin: 0 0 12px auto;
+    background: transparent;
+    color: var(--ivory);
+    border: 1px solid var(--line);
+    padding: 8px 14px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(25px, 6vw, 85px);
+    align-items: start;
+}
+
+.contact-links {
+    border-top: 1px solid var(--line);
+}
+
+.contact-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+    font-weight: 700;
+}
+
+.contact-link:hover {
+    color: var(--accent);
+}
+
+.contact-form-panel {
+    border: 1px solid var(--line);
+    background: var(--surface-raised);
+    padding: clamp(20px, 4vw, 40px);
+}
+
+.contact-form-panel h2 {
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+    margin-bottom: 14px;
+}
+
+.contact-form-panel > p {
+    font-size: .9rem;
+    margin-bottom: 24px;
+}
+
+#enquiry-form input, #enquiry-form select, #enquiry-form textarea {
+    margin-bottom: 18px;
+}
+
+#draft-panel {
+    margin-top: 25px;
+}
+
+#draft-panel .actions {
+    margin-top: 16px;
+}
+
+#copy-status {
+    margin-top: 12px;
+    font-size: .85rem;
+}
